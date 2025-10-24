@@ -1,0 +1,18 @@
+{
+  "name": "situational-awareness-monitor",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "bun run monitor.ts",
+    "setup": "./setup.sh",
+    "stop": "launchctl unload ~/Library/LaunchAgents/com.situational.awareness.monitor.plist",
+    "install-browsers": "bunx playwright install chromium"
+  },
+  "dependencies": {
+    "jsdom": "^27.0.1",
+    "playwright": "^1.40.0",
+    "tesseract.js": "^6.0.1"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}

@@ -1,0 +1,5 @@
+node_modules/
+holdings.log
+holdings-data.json
+*.png
+.DS_Store
